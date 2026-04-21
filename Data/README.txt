@@ -1,0 +1,1 @@
+I used these 2 real classic Moroccan plates as reference.
